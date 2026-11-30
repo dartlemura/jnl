@@ -1,0 +1,14 @@
+<!doctype html><html lang="en" data-theme="dark"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#0c1016"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><title>Folio</title>
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg"><link rel="apple-touch-icon" href="icon.svg"><link rel="stylesheet" href="styles.css"></head><body>
+<button id="th" aria-label="Switch theme">◐</button>
+<section class="view" id="v-pin"><div class="box"><div><h1 id="pt"></h1><p id="ps" class="sub"></p></div><div id="dots"><i></i><i></i><i></i><i></i></div><div id="kp"></div></div></section>
+<section class="view" id="v-pat"><div class="box"><div><h1 id="at"></h1><p id="as" class="sub"></p></div><div id="pat"><canvas id="cv"></canvas><b class="d"></b><b class="d"></b><b class="d"></b><b class="d"></b><b class="d"></b><b class="d"></b><b class="d"></b><b class="d"></b><b class="d"></b></div><button id="cn" class="lnk" hidden>Cancel</button></div></section>
+<section class="view" id="v-bio"><div class="box"><div><h1>Face unlock</h1><p id="bm" class="sub">Use your device's face recognition as the second lock.</p></div><button class="btn" id="be">Enable face unlock</button><button class="lnk" id="bs">Use PIN instead</button></div></section>
+<section class="view" id="v-home"><div class="box"><time id="hc"></time><p id="hd" class="sub"></p><div class="empty"><h2>Welcome</h2><p class="sub">Nothing here yet.</p></div></div></section>
+<section class="view" id="v-write"><div class="wr"><header><h2 id="wd"></h2><p class="sub" id="wt"></p></header><textarea id="txt" placeholder="Write freely…" spellcheck="true"></textarea><footer><span id="wc" class="sub"></span><button class="btn" id="sv" disabled>Save entry</button></footer></div></section>
+<section class="view" id="v-read"><div class="wr"><header class="row"><h2>Entries</h2><button class="lnk" id="cl">Close</button></header><div id="list"></div></div></section>
+<div id="fc"><div class="scan"></div><p class="sub">Verifying…</p></div><div id="ts"></div>
+<script src="app.js"></script></body></html>
